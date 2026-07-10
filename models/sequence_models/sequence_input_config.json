@@ -1,0 +1,23 @@
+{
+    "max_vocab_size": 20000,
+    "actual_vocab_size": 18782,
+    "sequence_length_percentile": 95,
+    "raw_max_sequence_length": 34,
+    "min_sequence_length": 20,
+    "max_sequence_length_cap": 128,
+    "max_sequence_length": 34,
+    "oov_token": "<OOV>",
+    "tokenizer_filters": "",
+    "tokenizer_lower": false,
+    "padding": "post",
+    "truncating": "post",
+    "text_feature": "text_preprocessed",
+    "label_column": "sentiment",
+    "num_classes": 3,
+    "class_labels": [
+        0,
+        1,
+        2
+    ],
+    "note": "Tokenizer LSTM/GRU hanya di-fit pada data train. Validation dan test hanya ditransform menggunakan tokenizer yang sama. filters='' dan lower=False digunakan karena cleaning dan case folding sudah dilakukan secara eksplisit pada pipeline preprocessing utama."
+}

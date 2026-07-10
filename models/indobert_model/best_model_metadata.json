@@ -1,0 +1,31 @@
+{
+    "model": "IndoBERT",
+    "base_model": "indobenchmark/indobert-base-p1",
+    "saved_model_dir": "/content/drive/MyDrive/Skripsi_BAB4_PPKM/03_models/indobert_model/best_model",
+    "best_model_checkpoint": "/content/drive/MyDrive/Skripsi_BAB4_PPKM/03_models/indobert_model/training_output/checkpoint-518",
+    "model_selection_metric": "validation_weighted_f1",
+    "best_metric_value": 0.84273887571015,
+    "load_best_model_at_end": true,
+    "greater_is_better": true,
+    "trainer_class": "WeightedLossTrainer",
+    "loss_function": "weighted_cross_entropy",
+    "class_weight_strategy": "sqrt_balanced",
+    "class_weight": {
+        "0": 1.3518852832191597,
+        "1": 0.8678618172932687,
+        "2": 0.9427521069498317
+    },
+    "tokenizer": "indobenchmark/indobert-base-p1",
+    "num_labels": 3,
+    "id2label": {
+        "0": "Positif",
+        "1": "Netral",
+        "2": "Negatif"
+    },
+    "label2id": {
+        "Positif": 0,
+        "Netral": 1,
+        "Negatif": 2
+    },
+    "note": "Model IndoBERT yang disimpan merupakan best model berdasarkan validation weighted F1. IndoBERT dilatih menggunakan weighted cross entropy dengan class weight yang dihitung hanya dari data train."
+}

@@ -1,0 +1,4 @@
+{
+    "max_length_indobert": 52,
+    "model_name": "indobenchmark/indobert-base-p1"
+}
