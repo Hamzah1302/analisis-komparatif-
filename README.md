@@ -26,7 +26,7 @@ prototype_ppkm_sentiment/
 │   ├── 2_🧪_Simulasi_Robustness.py
 │   ├── 3_📊_Dashboard_Hasil.py
 │   └── 4_📁_Upload_Dataset.py
-├── models/                         # ⚠️ ISI SENDIRI — lihat bagian 2
+├── models/                         
 │   ├── sequence_models/
 │   │   ├── best_lstm_model.keras
 │   │   ├── best_gru_model.keras
@@ -35,7 +35,7 @@ prototype_ppkm_sentiment/
 │   ├── indobert_model/
 │   ├── indobert_inference_config.json
 │   └── label_mapping.json
-└── results/                        # ⚠️ ISI SENDIRI — lihat bagian 2
+└── results/                        
     ├── all_models_test_comparison.csv
     ├── all_models_efficiency_comparison.csv
     ├── all_models_robustness_clean_vs_noisy.csv
